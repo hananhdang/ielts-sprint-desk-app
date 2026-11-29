@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T03:19:03Z",
+  "updatedAt": "2026-11-29T02:05:24Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Happy Pod: Why birdwatching is good for the brain",
+          "date": "Sat, 28 Nov 2026 12:00:00 +0000",
+          "description": "A new study reveals the simple act of birdwatching is good news for our brains and slows down signs of ageing. We hear from a professor who recently discovered that the activity of spotting and identifying birds can help slow down cognitive decline, and from a young birdwatcher who is passionate about it. Also in this edition, the six rubbish collectors who saved a man's life. Jack was taking out his trash when he accidentally cut his wrist on the lid of a tin. We meet the 15-year-old who has b…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq8lhl.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pq8mwm",
+          "guid": "urn:bbc:podcast:p0pq8mwm"
+        },
+        {
+          "title": "US asks Mexicans to contact cartel tip line",
+          "date": "Sat, 28 Nov 2026 04:16:00 +0000",
+          "description": "A diplomatic row has broken out between Mexico and the United States after the US Drug Enforcement Administration, the DEA, set up a drug cartel hotline. Mexicans can anonymously report cartel members and corrupt officials. Mexico's president, Claudia Sheinbaum, has described the hotline as interference. Also: the medical charity, MSF, says two employees have been killed in an Israeli strike on one of its clinics in Gaza. The IDF says the pair were Hamas terrorists. Canada's Supreme Court uphol…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqbrz8.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pqbs0c",
+          "guid": "urn:bbc:podcast:p0pqbs0c"
+        },
+        {
           "title": "Can Pedro Sanchez hold on to Spain?",
           "date": "Fri, 27 Nov 2026 16:13:00 +0000",
           "description": "Polls tip Spain's Prime Minister, Pedro Sanchez, to lose Sunday's general election. The far-right Vox party is predicted to be part of a new coalition government led by the centre-right People's Party's Alberto Núñez Feijóo. Also: Mathematicians warn that AI could crack encryption in the banking system. Turkish officials say they've arrested nine people from one of the last pro-opposition broadcasters in the country. The World Health Organisation says nearly 700 suspected cases of meningitis ha…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppr6k6.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pprc4x",
           "guid": "urn:bbc:podcast:p0pprc4x"
-        },
-        {
-          "title": "Is Jensen Huang's reinstatement good news for China?",
-          "date": "Tue, 24 Nov 2026 16:47:00 +0000",
-          "description": "The surprise reinstatement of Jensen Huang as head of the US chipmaker, Nvidia, has seen mixed reactions worldwide -- but what do people in China make of it all? Also: Malaysia is criticised by human rights groups after saying it will send more migrants back to Myanmar - around two thirds of migrants living in Malaysia are Muslim Rohingyas. The security services in the UK are warning that British companies that provide military supplies to Ukraine could become a military target for Russia. The…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppnzlx.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ppp111",
-          "guid": "urn:bbc:podcast:p0ppp111"
-        },
-        {
-          "title": "Stock markets jump after Nvidia boss reinstated",
-          "date": "Tue, 24 Nov 2026 05:48:00 +0000",
-          "description": "Global stock markets surge after the US chipmaker Nvidia reinstates its chief executive Jensen Huang. Shares in the firm close sharply higher in New York following the news. Nvidia has come under heavy pressure from President Trump to allow the return of Mr Huang, who resigned earlier this month after admitting having an affair with an alleged Chinese spy. Also, The head of Nato says the alliance will defend against threats in space following German media reports that Russia may be preparing to…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppkq65.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ppkqn5",
-          "guid": "urn:bbc:podcast:p0ppkqn5"
         }
       ]
     },
