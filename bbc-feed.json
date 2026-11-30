@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T02:05:24Z",
+  "updatedAt": "2026-11-30T02:43:16Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Global Story: How to prove a genocide",
+          "date": "Sun, 29 Nov 2026 20:00:00 +0000",
+          "description": "On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority. The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were killed and more 700,000 were forced to flee to neighbouring Bangladesh. The ICJ ruling marks the first time a state has ever been found guilty of genocide by an international court. Asma speaks to Philippe Sands, one of the key lawyers involved in the landmark ca…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq7nsz.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pq7pk0",
+          "guid": "urn:bbc:podcast:p0pq7pk0"
+        },
+        {
+          "title": "Dozens killed in government airstrikes in Myanmar",
+          "date": "Sun, 29 Nov 2026 04:30:00 +0000",
+          "description": "A series of air attacks carried out by government forces in Myanmar kill dozens of people in the latest deaths in the country's civil war. Strikes hit a wedding venue, a school and a market. Also: in Israel, the opposition leader, Gadi Eisenkot, and the caretaker prime minister, Benjamin Netanyahu, are set to discuss power sharing. Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal. Local elections in Taiwan prov…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqgb3b.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pqgb4r",
+          "guid": "urn:bbc:podcast:p0pqgb4r"
+        },
+        {
           "title": "The Happy Pod: Why birdwatching is good for the brain",
           "date": "Sat, 28 Nov 2026 12:00:00 +0000",
           "description": "A new study reveals the simple act of birdwatching is good news for our brains and slows down signs of ageing. We hear from a professor who recently discovered that the activity of spotting and identifying birds can help slow down cognitive decline, and from a young birdwatcher who is passionate about it. Also in this edition, the six rubbish collectors who saved a man's life. Jack was taking out his trash when he accidentally cut his wrist on the lid of a tin. We meet the 15-year-old who has b…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppz1cj.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0ppz1kd",
           "guid": "urn:bbc:podcast:p0ppz1kd"
-        },
-        {
-          "title": "US announces new tariffs on China and other countries",
-          "date": "Wed, 25 Nov 2026 16:47:00 +0000",
-          "description": "The US has announced a fresh raft of tariffs as Donald Trump pushes ahead with his signature trade policy. The new taxes charged on imports to America are set to hit many of the country's biggest trading partners, including China, the EU, India, and Japan. China is facing the highest rate of up to 40%, followed by Vietnam at up to 35%. The new duties are not expected to take effect until next year. Also: A hostage crisis involving dozens of people in Colombia has come to a dramatic end. South A…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppwplz.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ppwqrn",
-          "guid": "urn:bbc:podcast:p0ppwqrn"
-        },
-        {
-          "title": "Huawei has been found guilty of bank fraud in the US",
-          "date": "Wed, 25 Nov 2026 06:05:00 +0000",
-          "description": "The Chinese telecoms company, which has rejected its convictions in the United States, said the allegations were baseless and has threatened to take legal action. The jury in the landmark trial in New York cleared the firm of a more serious charge of racketeering. Also, a hostage crisis is underway in Colombia where gunmen are holding more than a dozen people captive at a supermarket. Senegal have been reinstated as African football champions almost ten months after they beat Morocco. The victi…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppr6k6.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pprc4x",
-          "guid": "urn:bbc:podcast:p0pprc4x"
         }
       ]
     },
