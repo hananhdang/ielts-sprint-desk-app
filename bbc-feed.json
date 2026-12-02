@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T09:56:09Z",
+  "updatedAt": "2026-12-02T16:48:05Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,30 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "US concerned Ukraine war threat is growing",
+          "date": "Wed, 02 Dec 2026 14:35:00 +0000",
+          "description": "The American Secretary of State Marco Rubio says the US is concerned that the Ukraine war could spread into NATO territory. He was speaking ahead of a meeting of NATO foreign ministers in Brussels. The talks come on the same day that six people were killed in a Russian strike on Kharkiv central bus station. Also: \"panic buttons\" are being installed in public spaces in the Pakistani city of Lahore in an effort to improve safety of women and girls. The Indonesian orangutan Beni completes his reha…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr1zyd.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pr215s",
+          "guid": "urn:bbc:podcast:p0pr215s"
+        },
+        {
+          "title": "British screen legend Michael Caine dies aged 93",
+          "date": "Wed, 02 Dec 2026 05:29:00 +0000",
+          "description": "We look back at the life and career of the British film actor Michael Caine, who's died at the age of 93. Tributes have flooded in for the double Oscar-winner, whose career spanned many decades. He appeared in more than 100 films - including The Italian Job, Alfie, Get Carter, Hannah and Her Sisters and The Dark Knight. Also: a US Congressional hearing into the Nvidia boss, Jensen Huang, has accused him of showing a wilful blindness to national security risks. Israeli settlers have set fire to…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqyvdg.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pqyvr1",
+          "guid": "urn:bbc:podcast:p0pqyvr1"
+        },
+        {
+          "title": "North Korea leader on historic visit to China",
+          "date": "Tue, 01 Dec 2026 16:53:00 +0000",
+          "description": "The North Korean leader Kim Jong Un is in Beijing for talks with President Xi Jinping - his first state visit to China since coming to power 15 years ago. Beijing is trying to strengthen its influence on North Korea at a time when the country has been drawing closer to Russia. For his part, Mr Kim is hoping to boost his own international standing, and make his country less isolated on the world stage. Also: The lower house of India's parliament votes to increase its number of seats by about 50%…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqvndy.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pqvp84",
+          "guid": "urn:bbc:podcast:p0pqvp84"
+        },
+        {
           "title": "US judge halts firing squad execution of army killer",
           "date": "Tue, 01 Dec 2026 05:25:00 +0000",
           "description": "A federal judge has temporarily halted the execution of a former US army major convicted of murdering 13 people at Fort Hood in Texas in 2009. Nidal Hasan was due to be executed by firing squad on Thursday, in what would have been the first US military execution since 1961. A judge in Kansas has given him more time to mount a legal challenge to his death sentence, while the Justice Department has appealed against the judge's decision. Also: the Syrian ex-general Bassam al-Hassan is arrested ove…",
@@ -115,30 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqgb3b.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pqgb4r",
           "guid": "urn:bbc:podcast:p0pqgb4r"
-        },
-        {
-          "title": "The Happy Pod: Why birdwatching is good for the brain",
-          "date": "Sat, 28 Nov 2026 12:00:00 +0000",
-          "description": "A new study reveals the simple act of birdwatching is good news for our brains and slows down signs of ageing. We hear from a professor who recently discovered that the activity of spotting and identifying birds can help slow down cognitive decline, and from a young birdwatcher who is passionate about it. Also in this edition, the six rubbish collectors who saved a man's life. Jack was taking out his trash when he accidentally cut his wrist on the lid of a tin. We meet the 15-year-old who has b…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq8lhl.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pq8mwm",
-          "guid": "urn:bbc:podcast:p0pq8mwm"
-        },
-        {
-          "title": "US asks Mexicans to contact cartel tip line",
-          "date": "Sat, 28 Nov 2026 04:16:00 +0000",
-          "description": "A diplomatic row has broken out between Mexico and the United States after the US Drug Enforcement Administration, the DEA, set up a drug cartel hotline. Mexicans can anonymously report cartel members and corrupt officials. Mexico's president, Claudia Sheinbaum, has described the hotline as interference. Also: the medical charity, MSF, says two employees have been killed in an Israeli strike on one of its clinics in Gaza. The IDF says the pair were Hamas terrorists. Canada's Supreme Court uphol…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqbrz8.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqbs0c",
-          "guid": "urn:bbc:podcast:p0pqbs0c"
-        },
-        {
-          "title": "Can Pedro Sanchez hold on to Spain?",
-          "date": "Fri, 27 Nov 2026 16:13:00 +0000",
-          "description": "Polls tip Spain's Prime Minister, Pedro Sanchez, to lose Sunday's general election. The far-right Vox party is predicted to be part of a new coalition government led by the centre-right People's Party's Alberto Núñez Feijóo. Also: Mathematicians warn that AI could crack encryption in the banking system. Turkish officials say they've arrested nine people from one of the last pro-opposition broadcasters in the country. The World Health Organisation says nearly 700 suspected cases of meningitis ha…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq8rz2.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pq8vbc",
-          "guid": "urn:bbc:podcast:p0pq8vbc"
         }
       ]
     },
