@@ -1,11 +1,19 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T16:48:05Z",
+  "updatedAt": "2026-12-03T20:59:38Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
       "episodes": [
+        {
+          "title": "Is ignoring someone ever OK?",
+          "date": "Thu, 03 Dec 2026 09:58:00 +0000",
+          "description": "Imagine the situation… you go on a first date with someone and everything seems like it went quite well. You say you'll see each other again and you send a message trying to arrange a second date. But there's no response. You message again… still no response! Sadly, many of us have had this experience. It's called ghosting and it doesn't only happen in the dating world. Becca and Phil discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO VERSION! It's the same program…",
+          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261203_6_minute_english_is_ignoring_someone_ever_ok_download.mp3",
+          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203",
+          "guid": "urn:bbc:podcast:p0pr6jv8"
+        },
         {
           "title": "Is Gen Z getting less intelligent?",
           "date": "Thu, 26 Nov 2026 09:31:00 +0000",
@@ -61,14 +69,6 @@
           "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261015_6_minute_english_why_do_people_buy_gold_download.mp3",
           "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261015",
           "guid": "urn:bbc:podcast:p0pgs2w6"
-        },
-        {
-          "title": "Are people drinking less alcohol?",
-          "date": "Thu, 08 Oct 2026 08:28:00 +0000",
-          "description": "In recent generations many people have chosen to stop drinking alcohol. Surveys from the UK suggest that 16 to 24-year-olds are more likely to be non-drinkers than the older generations. Many people are sharing their experience of drinking less alcohol or being completely sober on social media. Some people have been saying that they want to go out more to drink and have fun with friends, but they have concerns about fitness and wellness. Georgie and Neil discuss this and teach you some new voca…",
-          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261008_6_minute_english_are_people_drinking_less_alcohol_download.mp3",
-          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261008",
-          "guid": "urn:bbc:podcast:p0pflmn5"
         }
       ]
     },
@@ -76,6 +76,22 @@
       "label": "Global News Podcast",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
+        {
+          "title": "This year's El Niño weather pattern strongest ever",
+          "date": "Thu, 03 Dec 2026 16:32:00 +0000",
+          "description": "The World Meteorological Organisation has warned that the strongest El Niño weather phenomenon ever recorded is expected to intensify even further in the coming weeks. The UN body says El Niño is already being linked to floods and droughts around the world and an unprecedented surge in global temperatures. Also: eight tech giants join forces to call for better encryption amid fears over the power of AI. Nearly 4,000 people listed as missing in the Nepal floods in August are officially declared…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr9461.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pr95bg",
+          "guid": "urn:bbc:podcast:p0pr95bg"
+        },
+        {
+          "title": "Execution of US Army mass shooter set to proceed",
+          "date": "Thu, 03 Dec 2026 05:37:00 +0000",
+          "description": "A US appeals court has allowed the Fort Hood shooter's firing squad execution to go ahead, reversing a previous decision. Nidal Hasan's lawyers say they will appeal to the Supreme Court to intervene. Also: Nvidia's top lawyer contradicts Jensen Huang in closed-door testimony; heavy rain floods temporary shelters in Gaza; Britain's Prince Harry is refused extra security; astronomers unveil an extraordinary map of our Milky Way galaxy; and the world's largest wildlife crossing opens above a busy…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr5jzp.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pr5k7w",
+          "guid": "urn:bbc:podcast:p0pr5k7w"
+        },
         {
           "title": "US concerned Ukraine war threat is growing",
           "date": "Wed, 02 Dec 2026 14:35:00 +0000",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqks0q.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pqks2q",
           "guid": "urn:bbc:podcast:p0pqks2q"
-        },
-        {
-          "title": "The Global Story: How to prove a genocide",
-          "date": "Sun, 29 Nov 2026 20:00:00 +0000",
-          "description": "On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority. The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were killed and more 700,000 were forced to flee to neighbouring Bangladesh. The ICJ ruling marks the first time a state has ever been found guilty of genocide by an international court. Asma speaks to Philippe Sands, one of the key lawyers involved in the landmark ca…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pq7nsz.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pq7pk0",
-          "guid": "urn:bbc:podcast:p0pq7pk0"
-        },
-        {
-          "title": "Dozens killed in government airstrikes in Myanmar",
-          "date": "Sun, 29 Nov 2026 04:30:00 +0000",
-          "description": "A series of air attacks carried out by government forces in Myanmar kill dozens of people in the latest deaths in the country's civil war. Strikes hit a wedding venue, a school and a market. Also: in Israel, the opposition leader, Gadi Eisenkot, and the caretaker prime minister, Benjamin Netanyahu, are set to discuss power sharing. Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal. Local elections in Taiwan prov…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqgb3b.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqgb4r",
-          "guid": "urn:bbc:podcast:p0pqgb4r"
         }
       ]
     },
