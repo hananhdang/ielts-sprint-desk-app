@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T20:59:38Z",
+  "updatedAt": "2026-12-04T10:39:44Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,14 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Jensen Huang gets fierce public grilling in Congress",
+          "date": "Fri, 04 Dec 2026 05:15:00 +0000",
+          "description": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four mayors in an investigation into links between politicians and organised crime;…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prdw9n.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prdwhz",
+          "guid": "urn:bbc:podcast:p0prdwhz"
+        },
+        {
           "title": "This year's El Niño weather pattern strongest ever",
           "date": "Thu, 03 Dec 2026 16:32:00 +0000",
           "description": "The World Meteorological Organisation has warned that the strongest El Niño weather phenomenon ever recorded is expected to intensify even further in the coming weeks. The UN body says El Niño is already being linked to floods and droughts around the world and an unprecedented surge in global temperatures. Also: eight tech giants join forces to call for better encryption amid fears over the power of AI. Nearly 4,000 people listed as missing in the Nepal floods in August are officially declared…",
@@ -131,14 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqnsmg.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pqnv8k",
           "guid": "urn:bbc:podcast:p0pqnv8k"
-        },
-        {
-          "title": "Spain's right-wing parties claim election victory",
-          "date": "Mon, 30 Nov 2026 05:26:00 +0000",
-          "description": "Spain's conservative People's Party and far-right Vox parties have won big in the snap election, paving the way for the most right-wing administration since the end of the Franco dictatorship. Socialist PM Pedro Sánchez concedes defeat. Also: Israel's leadership rivals fail to agree on a new government, while the country's military prosecutors use a controversial new law to seek the death penalty for a Palestinian in the occupied West Bank. The former president of the Philippines, Rodrigo Duter…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqks0q.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqks2q",
-          "guid": "urn:bbc:podcast:p0pqks2q"
         }
       ]
     },
