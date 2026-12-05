@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T10:39:44Z",
+  "updatedAt": "2026-12-05T02:55:24Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,14 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Five killed in explosion at Russian nuclear facility",
+          "date": "Fri, 04 Dec 2026 16:08:00 +0000",
+          "description": "Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had \"spontaneously detonated at a site manufacturing conventional ammunition\". Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vice president of the Philippines, Sara Duterte, takes to the stand at her impeach…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prj8wk.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prjdxx",
+          "guid": "urn:bbc:podcast:p0prjdxx"
+        },
+        {
           "title": "Jensen Huang gets fierce public grilling in Congress",
           "date": "Fri, 04 Dec 2026 05:15:00 +0000",
           "description": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four mayors in an investigation into links between politicians and organised crime;…",
@@ -131,14 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqqm0b.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pqqm0q",
           "guid": "urn:bbc:podcast:p0pqqm0q"
-        },
-        {
-          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
-          "date": "Mon, 30 Nov 2026 16:37:00 +0000",
-          "description": "The former president of the Philippines, Rodrigo Duterte, has pleaded not guilty to all charges at the opening of his trial at the International Criminal Court in the Hague. The 81-year-old faces three counts of crimes against humanity over alleged killings during his so-called 'war on drugs'. Prosecutors allege that he helped create, direct and protect a system of extrajudicial killings targeting suspected drug dealers and users. The charges involve 76 murders and two attempted murders. Also:…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqnsmg.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqnv8k",
-          "guid": "urn:bbc:podcast:p0pqnv8k"
         }
       ]
     },
