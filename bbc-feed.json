@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T02:55:24Z",
+  "updatedAt": "2026-12-06T02:21:05Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
+          "date": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "description": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host. Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridg…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prhnbf.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prhpss",
+          "guid": "urn:bbc:podcast:p0prhpss"
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton jailed",
+          "date": "Sat, 05 Dec 2026 03:49:00 +0000",
+          "description": "The former US national security adviser, John Bolton, has been sentenced to six months in prison for mishandling classified information related to his time in office during Donald Trump's first term. Mr Bolton - who has since become a fierce critic of the president - had pleaded guilty. Also: The leaders of Britain and France accuse the Russian government of \"a crude attempt at disinformation\" by promoting claims they discussed prolonging the war in Ukraine. Lawyers for the Ford Hood mass shoot…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prm5x6.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prm60c",
+          "guid": "urn:bbc:podcast:p0prm60c"
+        },
+        {
           "title": "Five killed in explosion at Russian nuclear facility",
           "date": "Fri, 04 Dec 2026 16:08:00 +0000",
           "description": "Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had \"spontaneously detonated at a site manufacturing conventional ammunition\". Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vice president of the Philippines, Sara Duterte, takes to the stand at her impeach…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqyvdg.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pqyvr1",
           "guid": "urn:bbc:podcast:p0pqyvr1"
-        },
-        {
-          "title": "North Korea leader on historic visit to China",
-          "date": "Tue, 01 Dec 2026 16:53:00 +0000",
-          "description": "The North Korean leader Kim Jong Un is in Beijing for talks with President Xi Jinping - his first state visit to China since coming to power 15 years ago. Beijing is trying to strengthen its influence on North Korea at a time when the country has been drawing closer to Russia. For his part, Mr Kim is hoping to boost his own international standing, and make his country less isolated on the world stage. Also: The lower house of India's parliament votes to increase its number of seats by about 50%…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqvndy.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqvp84",
-          "guid": "urn:bbc:podcast:p0pqvp84"
-        },
-        {
-          "title": "US judge halts firing squad execution of army killer",
-          "date": "Tue, 01 Dec 2026 05:25:00 +0000",
-          "description": "A federal judge has temporarily halted the execution of a former US army major convicted of murdering 13 people at Fort Hood in Texas in 2009. Nidal Hasan was due to be executed by firing squad on Thursday, in what would have been the first US military execution since 1961. A judge in Kansas has given him more time to mount a legal challenge to his death sentence, while the Justice Department has appealed against the judge's decision. Also: the Syrian ex-general Bassam al-Hassan is arrested ove…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqqm0b.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqqm0q",
-          "guid": "urn:bbc:podcast:p0pqqm0q"
         }
       ]
     },
