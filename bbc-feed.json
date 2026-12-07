@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T02:21:05Z",
+  "updatedAt": "2026-12-07T02:33:31Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Global Story: The journalist who took on Rodrigo Duterte",
+          "date": "Sun, 06 Dec 2026 20:00:00 +0000",
+          "description": "Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prgypq.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prgyxf",
+          "guid": "urn:bbc:podcast:p0prgyxf"
+        },
+        {
+          "title": "US military executes Fort Hood killer by firing squad",
+          "date": "Sun, 06 Dec 2026 03:50:00 +0000",
+          "description": "The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages in Balochistan; who will be the UN's next leader; Welsh sheep are put inside virtual fences; and a music composer explains how the soundtrack to \"Behemoth!\" was a group project. The Global News Podcast brings you the breaking news you need to hear, as it happe…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prr3rh.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prr3vv",
+          "guid": "urn:bbc:podcast:p0prr3vv"
+        },
+        {
           "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
           "date": "Sat, 05 Dec 2026 12:00:00 +0000",
           "description": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host. Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridg…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr5jzp.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pr5k7w",
           "guid": "urn:bbc:podcast:p0pr5k7w"
-        },
-        {
-          "title": "US concerned Ukraine war threat is growing",
-          "date": "Wed, 02 Dec 2026 14:35:00 +0000",
-          "description": "The American Secretary of State Marco Rubio says the US is concerned that the Ukraine war could spread into NATO territory. He was speaking ahead of a meeting of NATO foreign ministers in Brussels. The talks come on the same day that six people were killed in a Russian strike on Kharkiv central bus station. Also: \"panic buttons\" are being installed in public spaces in the Pakistani city of Lahore in an effort to improve safety of women and girls. The Indonesian orangutan Beni completes his reha…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr1zyd.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pr215s",
-          "guid": "urn:bbc:podcast:p0pr215s"
-        },
-        {
-          "title": "British screen legend Michael Caine dies aged 93",
-          "date": "Wed, 02 Dec 2026 05:29:00 +0000",
-          "description": "We look back at the life and career of the British film actor Michael Caine, who's died at the age of 93. Tributes have flooded in for the double Oscar-winner, whose career spanned many decades. He appeared in more than 100 films - including The Italian Job, Alfie, Get Carter, Hannah and Her Sisters and The Dark Knight. Also: a US Congressional hearing into the Nvidia boss, Jensen Huang, has accused him of showing a wilful blindness to national security risks. Israeli settlers have set fire to…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqyvdg.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pqyvr1",
-          "guid": "urn:bbc:podcast:p0pqyvr1"
         }
       ]
     },
