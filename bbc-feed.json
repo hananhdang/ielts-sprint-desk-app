@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T02:33:31Z",
+  "updatedAt": "2026-12-08T07:07:00Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,30 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "NASA publishes 'magical' first images from new telescope",
+          "date": "Tue, 08 Dec 2026 05:53:00 +0000",
+          "description": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces plans to ban under-16s from using social media. North Korea's government is try…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps15m2.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ps164l",
+          "guid": "urn:bbc:podcast:p0ps164l"
+        },
+        {
+          "title": "Global battery giant suffers cyber attack",
+          "date": "Mon, 07 Dec 2026 16:05:00 +0000",
+          "description": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. A new TV version of the Harry Potter books…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pryv8h.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pryx8k",
+          "guid": "urn:bbc:podcast:p0pryx8k"
+        },
+        {
+          "title": "Eisenkot announces new government to oust Netanyahu",
+          "date": "Mon, 07 Dec 2026 05:21:00 +0000",
+          "description": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be approved by parliament. Also: Thousands of people have taken part in a ceremony a…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prvtvt.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0prvtxp",
+          "guid": "urn:bbc:podcast:p0prvtxp"
+        },
+        {
           "title": "The Global Story: The journalist who took on Rodrigo Duterte",
           "date": "Sun, 06 Dec 2026 20:00:00 +0000",
           "description": "Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get…",
@@ -115,30 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prj8wk.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0prjdxx",
           "guid": "urn:bbc:podcast:p0prjdxx"
-        },
-        {
-          "title": "Jensen Huang gets fierce public grilling in Congress",
-          "date": "Fri, 04 Dec 2026 05:15:00 +0000",
-          "description": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four mayors in an investigation into links between politicians and organised crime;…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prdw9n.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prdwhz",
-          "guid": "urn:bbc:podcast:p0prdwhz"
-        },
-        {
-          "title": "This year's El Niño weather pattern strongest ever",
-          "date": "Thu, 03 Dec 2026 16:32:00 +0000",
-          "description": "The World Meteorological Organisation has warned that the strongest El Niño weather phenomenon ever recorded is expected to intensify even further in the coming weeks. The UN body says El Niño is already being linked to floods and droughts around the world and an unprecedented surge in global temperatures. Also: eight tech giants join forces to call for better encryption amid fears over the power of AI. Nearly 4,000 people listed as missing in the Nepal floods in August are officially declared…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr9461.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pr95bg",
-          "guid": "urn:bbc:podcast:p0pr95bg"
-        },
-        {
-          "title": "Execution of US Army mass shooter set to proceed",
-          "date": "Thu, 03 Dec 2026 05:37:00 +0000",
-          "description": "A US appeals court has allowed the Fort Hood shooter's firing squad execution to go ahead, reversing a previous decision. Nidal Hasan's lawyers say they will appeal to the Supreme Court to intervene. Also: Nvidia's top lawyer contradicts Jensen Huang in closed-door testimony; heavy rain floods temporary shelters in Gaza; Britain's Prince Harry is refused extra security; astronomers unveil an extraordinary map of our Milky Way galaxy; and the world's largest wildlife crossing opens above a busy…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr5jzp.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pr5k7w",
-          "guid": "urn:bbc:podcast:p0pr5k7w"
         }
       ]
     },
