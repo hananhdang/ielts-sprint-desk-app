@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T07:07:00Z",
+  "updatedAt": "2026-12-09T05:46:34Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Chinese executive accused of smuggling Nvidia chips to China",
+          "date": "Wed, 09 Dec 2026 05:34:00 +0000",
+          "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scandal involving Nvidia's chief executive, Jensen Huang. Also: The president of Mic…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps76k5.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ps76x2",
+          "guid": "urn:bbc:podcast:p0ps76x2"
+        },
+        {
+          "title": "Germany gets first far-right state premier since WW2",
+          "date": "Tue, 08 Dec 2026 16:30:00 +0000",
+          "description": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although the AfD rejects the far-right label, it has been designated extreme-right by G…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps4xnt.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ps52pp",
+          "guid": "urn:bbc:podcast:p0ps52pp"
+        },
+        {
           "title": "NASA publishes 'magical' first images from new telescope",
           "date": "Tue, 08 Dec 2026 05:53:00 +0000",
           "description": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces plans to ban under-16s from using social media. North Korea's government is try…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prhnbf.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0prhpss",
           "guid": "urn:bbc:podcast:p0prhpss"
-        },
-        {
-          "title": "Ex-Trump adviser John Bolton jailed",
-          "date": "Sat, 05 Dec 2026 03:49:00 +0000",
-          "description": "The former US national security adviser, John Bolton, has been sentenced to six months in prison for mishandling classified information related to his time in office during Donald Trump's first term. Mr Bolton - who has since become a fierce critic of the president - had pleaded guilty. Also: The leaders of Britain and France accuse the Russian government of \"a crude attempt at disinformation\" by promoting claims they discussed prolonging the war in Ukraine. Lawyers for the Ford Hood mass shoot…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prm5x6.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prm60c",
-          "guid": "urn:bbc:podcast:p0prm60c"
-        },
-        {
-          "title": "Five killed in explosion at Russian nuclear facility",
-          "date": "Fri, 04 Dec 2026 16:08:00 +0000",
-          "description": "Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had \"spontaneously detonated at a site manufacturing conventional ammunition\". Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vice president of the Philippines, Sara Duterte, takes to the stand at her impeach…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prj8wk.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prjdxx",
-          "guid": "urn:bbc:podcast:p0prjdxx"
         }
       ]
     },
