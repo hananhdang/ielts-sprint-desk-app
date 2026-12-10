@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T05:46:34Z",
+  "updatedAt": "2026-12-10T09:38:51Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Nvidia cuts Jensen Huang's salary to $1",
+          "date": "Thu, 10 Dec 2026 05:39:00 +0000",
+          "description": "Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarital affairs became public, including one with a suspected Chinese spy. Also: The man trying to become Israel's next prime minister, Gadi Eisenkot, has signalled some big political shifts in his cabinet nominations. It comes as parliament prepares to vote on whe…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psfdqq.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psfdyc",
+          "guid": "urn:bbc:podcast:p0psfdyc"
+        },
+        {
+          "title": "An impromptu public holiday takes place in Iran",
+          "date": "Wed, 09 Dec 2026 16:08:00 +0000",
+          "description": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities. Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition deal with an ultra-orthodox Jewish party in a breakthrough that brings him close…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psbnyg.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psbqfn",
+          "guid": "urn:bbc:podcast:p0psbqfn"
+        },
+        {
           "title": "Chinese executive accused of smuggling Nvidia chips to China",
           "date": "Wed, 09 Dec 2026 05:34:00 +0000",
           "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scandal involving Nvidia's chief executive, Jensen Huang. Also: The president of Mic…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prgypq.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0prgyxf",
           "guid": "urn:bbc:podcast:p0prgyxf"
-        },
-        {
-          "title": "US military executes Fort Hood killer by firing squad",
-          "date": "Sun, 06 Dec 2026 03:50:00 +0000",
-          "description": "The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages in Balochistan; who will be the UN's next leader; Welsh sheep are put inside virtual fences; and a music composer explains how the soundtrack to \"Behemoth!\" was a group project. The Global News Podcast brings you the breaking news you need to hear, as it happe…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prr3rh.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prr3vv",
-          "guid": "urn:bbc:podcast:p0prr3vv"
-        },
-        {
-          "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
-          "date": "Sat, 05 Dec 2026 12:00:00 +0000",
-          "description": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host. Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridg…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prhnbf.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prhpss",
-          "guid": "urn:bbc:podcast:p0prhpss"
         }
       ]
     },
