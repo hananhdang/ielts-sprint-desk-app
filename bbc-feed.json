@@ -1,11 +1,19 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T09:38:51Z",
+  "updatedAt": "2026-12-11T10:54:40Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
       "episodes": [
+        {
+          "title": "The future of Vietnam’s coffee",
+          "date": "Thu, 10 Dec 2026 10:20:00 +0000",
+          "description": "How many coffees have you had today? We do of course love a cup of tea in the UK, but many of us also like to drink coffee... in fact, some of us actually prefer it! But do you know where the coffee you drink is grown? Climate change is having an effect on all coffee growers, including those in Vietnam, and it may end up changing the type of coffee beans we make our coffee from. Neil and Georgie discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO VERSION! It's the s…",
+          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261210_6_minute_english_the_future_of_vietnams_coffee_download.mp3",
+          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+          "guid": "urn:bbc:podcast:p0psgn8p"
+        },
         {
           "title": "Is ignoring someone ever OK?",
           "date": "Thu, 03 Dec 2026 09:58:00 +0000",
@@ -61,14 +69,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0phyzz9.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0phz9z7",
           "guid": "urn:bbc:podcast:p0phz9z7"
-        },
-        {
-          "title": "Why has gold got so expensive?",
-          "date": "Thu, 15 Oct 2026 09:24:00 +0000",
-          "description": "Many of us own jewellery or other items that are gold coloured, but do you own anything that is made from real gold? Gold is a precious metal, which means that there is a limited supply in the world. This not only makes it expensive, but also means that it holds a relatively stable value. So, why are investors interested in it, and should the rest of us start buying more of it? Georgie and Phil discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO VERSION! 6 Minute En…",
-          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261015_6_minute_english_why_do_people_buy_gold_download.mp3",
-          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261015",
-          "guid": "urn:bbc:podcast:p0pgs2w6"
         }
       ]
     },
@@ -76,6 +76,22 @@
       "label": "Global News Podcast",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
+        {
+          "title": "Eisenkot ousts Netanyahu as Israeli PM",
+          "date": "Fri, 11 Dec 2026 06:02:00 +0000",
+          "description": "The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister. He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating the ousting of Israel's longest-serving prime minister. Supporters of Benjamin Netanyahu have blocked roads in protest against the new government. Also: The folk singer, Don McLean, best known for his massive hit American Pie, has died at the age of 81. An Am…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psnkgn.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psnwbs",
+          "guid": "urn:bbc:podcast:p0psnwbs"
+        },
+        {
+          "title": "2027 is predicted to be hottest year on record",
+          "date": "Thu, 10 Dec 2026 15:36:00 +0000",
+          "description": "Britain's national weather service says that next year is almost certain to be the hottest ever recorded globally. The Met Office is predicting that average temperatures will reach one point seven (1.7) degrees Celsius above pre- industrial levels. The main driver is the build- up of greenhouse gases in the atmosphere, but temperatures are being pushed up further by the most powerful El Niño weather phenomenon on record. Also, Israel's parliament is voting on a new government. If approved, Gadi…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psjtv8.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psjx8c",
+          "guid": "urn:bbc:podcast:p0psjx8c"
+        },
         {
           "title": "Nvidia cuts Jensen Huang's salary to $1",
           "date": "Thu, 10 Dec 2026 05:39:00 +0000",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pryv8h.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pryx8k",
           "guid": "urn:bbc:podcast:p0pryx8k"
-        },
-        {
-          "title": "Eisenkot announces new government to oust Netanyahu",
-          "date": "Mon, 07 Dec 2026 05:21:00 +0000",
-          "description": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be approved by parliament. Also: Thousands of people have taken part in a ceremony a…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prvtvt.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prvtxp",
-          "guid": "urn:bbc:podcast:p0prvtxp"
-        },
-        {
-          "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-          "date": "Sun, 06 Dec 2026 20:00:00 +0000",
-          "description": "Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prgypq.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0prgyxf",
-          "guid": "urn:bbc:podcast:p0prgyxf"
         }
       ]
     },
