@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T10:54:40Z",
+  "updatedAt": "2026-12-12T11:07:31Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+          "date": "Sat, 12 Dec 2026 04:38:00 +0000",
+          "description": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out in a landmark rugby case; Anthony Joshua beats Tyson Fury to become three-time…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psvfq4.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psvfxb",
+          "guid": "urn:bbc:podcast:p0psvfxb"
+        },
+        {
+          "title": "Passport hacker: 'I wanted to expose security risk'",
+          "date": "Fri, 11 Dec 2026 16:16:00 +0000",
+          "description": "Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's intelligence services blame Russia for explosion in Kyiv that killed high-ranking army general. Almost a year after US imposed fuel blockade on Cuba, we examine its effect on people’s mental health. Heavyweight boxers Tyson Fury and Anthony Joshua to finally meet…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrvm5.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psrxh3",
+          "guid": "urn:bbc:podcast:p0psrxh3"
+        },
+        {
           "title": "Eisenkot ousts Netanyahu as Israeli PM",
           "date": "Fri, 11 Dec 2026 06:02:00 +0000",
           "description": "The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister. He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating the ousting of Israel's longest-serving prime minister. Supporters of Benjamin Netanyahu have blocked roads in protest against the new government. Also: The folk singer, Don McLean, best known for his massive hit American Pie, has died at the age of 81. An Am…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps4xnt.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0ps52pp",
           "guid": "urn:bbc:podcast:p0ps52pp"
-        },
-        {
-          "title": "NASA publishes 'magical' first images from new telescope",
-          "date": "Tue, 08 Dec 2026 05:53:00 +0000",
-          "description": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces plans to ban under-16s from using social media. North Korea's government is try…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps15m2.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ps164l",
-          "guid": "urn:bbc:podcast:p0ps164l"
-        },
-        {
-          "title": "Global battery giant suffers cyber attack",
-          "date": "Mon, 07 Dec 2026 16:05:00 +0000",
-          "description": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. A new TV version of the Harry Potter books…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pryv8h.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pryx8k",
-          "guid": "urn:bbc:podcast:p0pryx8k"
         }
       ]
     },
