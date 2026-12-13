@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T11:07:31Z",
+  "updatedAt": "2026-12-13T09:06:25Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,10 +77,26 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Serbia in mourning after deadly explosion at weapons factory",
+          "date": "Sun, 13 Dec 2026 04:38:00 +0000",
+          "description": "Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing protestors have clashed with police, with tear gas, water cannon and stun grenad…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pszjm0.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pszkg4",
+          "guid": "urn:bbc:podcast:p0pszkg4"
+        },
+        {
+          "title": "The Happy Pod: Birthday wishes to our baby, from the world",
+          "date": "Sat, 12 Dec 2026 12:00:00 +0000",
+          "description": "Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations of his family and they said it didn't taste that bad. Plus, the two families who bought a house toge…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrh3n.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psrhnh",
+          "guid": "urn:bbc:podcast:p0psrhnh"
+        },
+        {
           "title": "Are planned festive ceasefires in Ukraine just a gesture?",
           "date": "Sat, 12 Dec 2026 04:38:00 +0000",
           "description": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out in a landmark rugby case; Anthony Joshua beats Tyson Fury to become three-time…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psvfq4.mp3",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psxjkv.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0psvfxb",
           "guid": "urn:bbc:podcast:p0psvfxb"
         },
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psbnyg.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0psbqfn",
           "guid": "urn:bbc:podcast:p0psbqfn"
-        },
-        {
-          "title": "Chinese executive accused of smuggling Nvidia chips to China",
-          "date": "Wed, 09 Dec 2026 05:34:00 +0000",
-          "description": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scandal involving Nvidia's chief executive, Jensen Huang. Also: The president of Mic…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps76k5.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ps76x2",
-          "guid": "urn:bbc:podcast:p0ps76x2"
-        },
-        {
-          "title": "Germany gets first far-right state premier since WW2",
-          "date": "Tue, 08 Dec 2026 16:30:00 +0000",
-          "description": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although the AfD rejects the far-right label, it has been designated extreme-right by G…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps4xnt.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ps52pp",
-          "guid": "urn:bbc:podcast:p0ps52pp"
         }
       ]
     },
