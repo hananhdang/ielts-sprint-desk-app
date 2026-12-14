@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T09:06:25Z",
+  "updatedAt": "2026-12-14T09:30:42Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "World leaders gathering in Florida ahead of G20 summit",
+          "date": "Mon, 14 Dec 2026 05:31:00 +0000",
+          "description": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens. Also, as we publish this podcast, Chinese state media are reporting that a 5.…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt398s.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pt39jq",
+          "guid": "urn:bbc:podcast:p0pt39jq"
+        },
+        {
+          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
+          "date": "Sun, 13 Dec 2026 20:00:00 +0000",
+          "description": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK insist the conversation never happened. So where did this transcript come from,…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psq4hx.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0psq520",
+          "guid": "urn:bbc:podcast:p0psq520"
+        },
+        {
           "title": "Serbia in mourning after deadly explosion at weapons factory",
           "date": "Sun, 13 Dec 2026 04:38:00 +0000",
           "description": "Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing protestors have clashed with police, with tear gas, water cannon and stun grenad…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psjtv8.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0psjx8c",
           "guid": "urn:bbc:podcast:p0psjx8c"
-        },
-        {
-          "title": "Nvidia cuts Jensen Huang's salary to $1",
-          "date": "Thu, 10 Dec 2026 05:39:00 +0000",
-          "description": "Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarital affairs became public, including one with a suspected Chinese spy. Also: The man trying to become Israel's next prime minister, Gadi Eisenkot, has signalled some big political shifts in his cabinet nominations. It comes as parliament prepares to vote on whe…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psfdqq.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psfdyc",
-          "guid": "urn:bbc:podcast:p0psfdyc"
-        },
-        {
-          "title": "An impromptu public holiday takes place in Iran",
-          "date": "Wed, 09 Dec 2026 16:08:00 +0000",
-          "description": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities. Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition deal with an ultra-orthodox Jewish party in a breakthrough that brings him close…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psbnyg.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psbqfn",
-          "guid": "urn:bbc:podcast:p0psbqfn"
         }
       ]
     },
