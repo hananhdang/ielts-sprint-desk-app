@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T09:30:42Z",
+  "updatedAt": "2026-12-15T15:24:59Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "G20 summit overshadowed by Putin video call",
+          "date": "Tue, 15 Dec 2026 06:00:00 +0000",
+          "description": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invaded Ukraine almost five years ago, drawing sharp pushback and confrontation from European leaders. Also: South Korea launches a free homegrown AI service rivalling those of foreign competitors. The Amazonian chief who defended indigenous rights, Raoni Metuktire,…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt94hq.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pt9dlf",
+          "guid": "urn:bbc:podcast:p0pt9dlf"
+        },
+        {
+          "title": "Woman drugged and raped by husband speaks to BBC",
+          "date": "Mon, 14 Dec 2026 16:41:00 +0000",
+          "description": "The woman at the centre of a landmark rape trial in the UK has told the BBC she believes what happened to her could happen to anyone. Over a 13-year period, Joanne Young’s husband, Philip Young, drugged her, raped her and arranged for strangers to come into their home to sexually abuse her without her knowledge or consent. Also: Israel’s new government unanimously approves the establishment of the highest level of inquiry into the Hamas-led attacks on the 7th of October 2023. The cabinet had pl…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt6pnc.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pt6rqt",
+          "guid": "urn:bbc:podcast:p0pt6rqt"
+        },
+        {
           "title": "World leaders gathering in Florida ahead of G20 summit",
           "date": "Mon, 14 Dec 2026 05:31:00 +0000",
           "description": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens. Also, as we publish this podcast, Chinese state media are reporting that a 5.…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrvm5.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0psrxh3",
           "guid": "urn:bbc:podcast:p0psrxh3"
-        },
-        {
-          "title": "Eisenkot ousts Netanyahu as Israeli PM",
-          "date": "Fri, 11 Dec 2026 06:02:00 +0000",
-          "description": "The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister. He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating the ousting of Israel's longest-serving prime minister. Supporters of Benjamin Netanyahu have blocked roads in protest against the new government. Also: The folk singer, Don McLean, best known for his massive hit American Pie, has died at the age of 81. An Am…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psnkgn.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psnwbs",
-          "guid": "urn:bbc:podcast:p0psnwbs"
-        },
-        {
-          "title": "2027 is predicted to be hottest year on record",
-          "date": "Thu, 10 Dec 2026 15:36:00 +0000",
-          "description": "Britain's national weather service says that next year is almost certain to be the hottest ever recorded globally. The Met Office is predicting that average temperatures will reach one point seven (1.7) degrees Celsius above pre- industrial levels. The main driver is the build- up of greenhouse gases in the atmosphere, but temperatures are being pushed up further by the most powerful El Niño weather phenomenon on record. Also, Israel's parliament is voting on a new government. If approved, Gadi…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psjtv8.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psjx8c",
-          "guid": "urn:bbc:podcast:p0psjx8c"
         }
       ]
     },
