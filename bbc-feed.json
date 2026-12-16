@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-15T15:24:59Z",
+  "updatedAt": "2026-12-16T09:30:04Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "G20 wraps but AI and Ukraine divisions remain",
+          "date": "Wed, 16 Dec 2026 05:44:00 +0000",
+          "description": "The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation. Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaughter over the Pike River mine disaster. Scientists are analysing ancient human t…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pth15r.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pth197",
+          "guid": "urn:bbc:podcast:p0pth197"
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange",
+          "date": "Tue, 15 Dec 2026 15:58:00 +0000",
+          "description": "Russia and Ukraine are conducting the largest prisoner-of-war exchange so far, involving more than 3,000 people over two days. The deal was agreed as part of negotiations overseen by the United States. Also: EU foreign policy chief, Kaja Kallas, visits Israel as the country's new government seeks to reset relations with the West; Australian retail giant Woolworths reels from a major cyber-attack; an Oklahoma town’s entire police force resigns after outrage over the arrest of a 70-year-old woman…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptdd5f.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptdf2t",
+          "guid": "urn:bbc:podcast:p0ptdf2t"
+        },
+        {
           "title": "G20 summit overshadowed by Putin video call",
           "date": "Tue, 15 Dec 2026 06:00:00 +0000",
           "description": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invaded Ukraine almost five years ago, drawing sharp pushback and confrontation from European leaders. Also: South Korea launches a free homegrown AI service rivalling those of foreign competitors. The Amazonian chief who defended indigenous rights, Raoni Metuktire,…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrh3n.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0psrhnh",
           "guid": "urn:bbc:podcast:p0psrhnh"
-        },
-        {
-          "title": "Are planned festive ceasefires in Ukraine just a gesture?",
-          "date": "Sat, 12 Dec 2026 04:38:00 +0000",
-          "description": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills one person at a mosque in Milwaukee; the White House reportedly warns Cuban leaders to go into exile or prepare for a military invasion; hundreds of head injury claims are thrown out in a landmark rugby case; Anthony Joshua beats Tyson Fury to become three-time…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psxjkv.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psvfxb",
-          "guid": "urn:bbc:podcast:p0psvfxb"
-        },
-        {
-          "title": "Passport hacker: 'I wanted to expose security risk'",
-          "date": "Fri, 11 Dec 2026 16:16:00 +0000",
-          "description": "Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's intelligence services blame Russia for explosion in Kyiv that killed high-ranking army general. Almost a year after US imposed fuel blockade on Cuba, we examine its effect on people’s mental health. Heavyweight boxers Tyson Fury and Anthony Joshua to finally meet…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrvm5.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psrxh3",
-          "guid": "urn:bbc:podcast:p0psrxh3"
         }
       ]
     },
