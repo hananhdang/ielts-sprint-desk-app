@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T09:30:04Z",
+  "updatedAt": "2026-12-17T01:47:00Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,14 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Hopes fade for Indian miners missing after blast",
+          "date": "Wed, 16 Dec 2026 16:11:00 +0000",
+          "description": "Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multiple bodies are recovered. Also: more Ukrainian and Russian prisoners-of-war are swapped by the warring sides on day two of an exchange on the Ukraine-Belarus border, witnessed by the US envoys, Steve Witkoff and Jared Kushner. Beijing says Washington has agreed…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptlfdc.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptlgym",
+          "guid": "urn:bbc:podcast:p0ptlgym"
+        },
+        {
           "title": "G20 wraps but AI and Ukraine divisions remain",
           "date": "Wed, 16 Dec 2026 05:44:00 +0000",
           "description": "The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation. Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaughter over the Pike River mine disaster. Scientists are analysing ancient human t…",
@@ -131,14 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pszjm0.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pszkg4",
           "guid": "urn:bbc:podcast:p0pszkg4"
-        },
-        {
-          "title": "The Happy Pod: Birthday wishes to our baby, from the world",
-          "date": "Sat, 12 Dec 2026 12:00:00 +0000",
-          "description": "Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations of his family and they said it didn't taste that bad. Plus, the two families who bought a house toge…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrh3n.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psrhnh",
-          "guid": "urn:bbc:podcast:p0psrhnh"
         }
       ]
     },
