@@ -1,11 +1,19 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T01:47:00Z",
+  "updatedAt": "2026-12-18T00:35:49Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
       "episodes": [
+        {
+          "title": "How to enjoy winter",
+          "date": "Thu, 17 Dec 2026 09:01:00 +0000",
+          "description": "What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live! Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in the summer, but there are things we can do to cheer ourselves up. Neil and Beth discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO VERSION! It's the same programme that you know and love, but now you can see us! Watch this podcast…",
+          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261217_6_minute_english_how_to_enjoy_winter_download.mp3",
+          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+          "guid": "urn:bbc:podcast:p0ptq39n"
+        },
         {
           "title": "The future of Vietnam’s coffee",
           "date": "Thu, 10 Dec 2026 10:20:00 +0000",
@@ -61,14 +69,6 @@
           "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261029_6_minute_english_is_aircon_the_answer_to_a_heating_world_download.mp3",
           "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
           "guid": "urn:bbc:podcast:p0pk7d0p"
-        },
-        {
-          "title": "What should you eat for a better night’s sleep?",
-          "date": "Thu, 22 Oct 2026 09:56:00 +0000",
-          "description": "Have you ever had the feeling of lying awake at night, unable to get to sleep? Many of us know what it is like to struggle with sleep, especially if we have drunk too much tea or coffee before bed! But did you know that your sleep quality can be affected by other parts of your diet too? Georgie and Phil discuss this and teach you some new vocabulary. Get a free transcript and quiz at bbclearningenglish.com (currently experiencing technical issues). Sign up for our email newsletter for tips and…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0phyzz9.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0phz9z7",
-          "guid": "urn:bbc:podcast:p0phz9z7"
         }
       ]
     },
@@ -76,6 +76,22 @@
       "label": "Global News Podcast",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
+        {
+          "title": "US Congress defies Trump veto on Epstein files",
+          "date": "Thu, 17 Dec 2026 16:55:00 +0000",
+          "description": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move, saying it jeopardises the privacy of abuse survivors and opens officials to legal attack; however his veto can be overridden with the backing of two-thirds of the House - now secured - and of the Senate. The Philippines Senate convicts Vice-President Sara Duterte in her impeachment tr…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pttq85.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pttr5p",
+          "guid": "urn:bbc:podcast:p0pttr5p"
+        },
+        {
+          "title": "UN peacekeepers killed by Israeli artillery in Syria",
+          "date": "Thu, 17 Dec 2026 05:50:00 +0000",
+          "description": "Israel apologises after a military strike hits a UN post in southern Syria, killing four Nepali peacekeepers and injuring at least ten others. Both Nepal and Syria have criticised the attack. Also: In the wake of a landmark court settlement in the US, the social media giant Meta begins rolling out new safety controls for teenagers on Facebook and Instagram. Argentina enters another recession in a blow to President Javier Milei, who took office three years ago promising to curb inflation and jum…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptp79h.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptp7xg",
+          "guid": "urn:bbc:podcast:p0ptp7xg"
+        },
         {
           "title": "Hopes fade for Indian miners missing after blast",
           "date": "Wed, 16 Dec 2026 16:11:00 +0000",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt398s.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pt39jq",
           "guid": "urn:bbc:podcast:p0pt39jq"
-        },
-        {
-          "title": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
-          "date": "Sun, 13 Dec 2026 20:00:00 +0000",
-          "description": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK insist the conversation never happened. So where did this transcript come from,…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psq4hx.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0psq520",
-          "guid": "urn:bbc:podcast:p0psq520"
-        },
-        {
-          "title": "Serbia in mourning after deadly explosion at weapons factory",
-          "date": "Sun, 13 Dec 2026 04:38:00 +0000",
-          "description": "Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing protestors have clashed with police, with tear gas, water cannon and stun grenad…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pszjm0.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pszkg4",
-          "guid": "urn:bbc:podcast:p0pszkg4"
         }
       ]
     },
