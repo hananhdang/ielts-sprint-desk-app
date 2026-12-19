@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T00:35:49Z",
+  "updatedAt": "2026-12-19T00:30:03Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Japan to overhaul its defence and security",
+          "date": "Fri, 18 Dec 2026 16:32:00 +0000",
+          "description": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening military ties with both China and North Korea. Also: Rescuers in India are struggling to navigate the…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv13ml.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pv15kl",
+          "guid": "urn:bbc:podcast:p0pv15kl"
+        },
+        {
+          "title": "Intelligence failures not to blame for Bondi Beach shootings",
+          "date": "Fri, 18 Dec 2026 06:10:00 +0000",
+          "description": "An Australian royal commission has concluded that extra counter-terrorism resources would not have prevented last year's mass shooting at Bondi Beach, in which fifteen people were killed at a Hanukkah celebration. The inquiry, led by a high court judge, made 74 recommendations. The prime minister, Anthony Albanese, described the report as an important blueprint for tackling antisemitism and making Jewish Australians feel safe. Also: Both houses of the US Congress overturn President Trump's veto…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptxqvn.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptxtrv",
+          "guid": "urn:bbc:podcast:p0ptxtrv"
+        },
+        {
           "title": "US Congress defies Trump veto on Epstein files",
           "date": "Thu, 17 Dec 2026 16:55:00 +0000",
           "description": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move, saying it jeopardises the privacy of abuse survivors and opens officials to legal attack; however his veto can be overridden with the backing of two-thirds of the House - now secured - and of the Senate. The Philippines Senate convicts Vice-President Sara Duterte in her impeachment tr…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt94hq.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pt9dlf",
           "guid": "urn:bbc:podcast:p0pt9dlf"
-        },
-        {
-          "title": "Woman drugged and raped by husband speaks to BBC",
-          "date": "Mon, 14 Dec 2026 16:41:00 +0000",
-          "description": "The woman at the centre of a landmark rape trial in the UK has told the BBC she believes what happened to her could happen to anyone. Over a 13-year period, Joanne Young’s husband, Philip Young, drugged her, raped her and arranged for strangers to come into their home to sexually abuse her without her knowledge or consent. Also: Israel’s new government unanimously approves the establishment of the highest level of inquiry into the Hamas-led attacks on the 7th of October 2023. The cabinet had pl…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt6pnc.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pt6rqt",
-          "guid": "urn:bbc:podcast:p0pt6rqt"
-        },
-        {
-          "title": "World leaders gathering in Florida ahead of G20 summit",
-          "date": "Mon, 14 Dec 2026 05:31:00 +0000",
-          "description": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens. Also, as we publish this podcast, Chinese state media are reporting that a 5.…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pt398s.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pt39jq",
-          "guid": "urn:bbc:podcast:p0pt39jq"
         }
       ]
     },
@@ -146,6 +146,14 @@
       "label": "Learning English Drama",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9s1.rss",
       "episodes": [
+        {
+          "title": "Classic Stories: Moby Dick",
+          "date": "Fri, 18 Dec 2026 11:55:00 +0000",
+          "description": "Enjoy a classic story in English and hear 9 uses of ‘see’ in 5 minutes. Explore our website by level, topic or language feature: https://www.bbc.co.uk/learningenglish/english/ Sign up for our email newsletter to stay up to date: https://www.bbc.co.uk/send/u178220599 Feeling Christmassy? Why not explore our programmes about Christmas: https://www.bbc.co.uk/learningenglish/topics/Christmas",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptz19x.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0ptz22j",
+          "guid": "urn:bbc:podcast:p0ptz22j"
+        },
         {
           "title": "Classic Stories: King Midas and his Golden Touch",
           "date": "Fri, 20 Nov 2026 09:41:00 +0000",
@@ -201,14 +209,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pdm5cz.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pdm6jq",
           "guid": "urn:bbc:podcast:p0pdm6jq"
-        },
-        {
-          "title": "Classic Stories: Robin Hood",
-          "date": "Fri, 25 Sep 2026 12:03:00 +0000",
-          "description": "Enjoy a classic story in English and learn 9 uses of ‘stand’ - in 5 minutes. FIND BBC LEARNING ENGLISH HERE: Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus LIKE PODCASTS? Try some of our other popular podcasts including: ✔️ 6 Minute English ✔️ Learning English from the News ✔️ Learning English Conversations They're all available by searching in your podcast app.",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pcgxq0.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pcgyjt",
-          "guid": "urn:bbc:podcast:p0pcgyjt"
         }
       ]
     }
