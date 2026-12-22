@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T00:23:46Z",
+  "updatedAt": "2026-12-22T02:40:48Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "European team join investigation of Serbia weapons blast",
+          "date": "Mon, 21 Dec 2026 16:51:00 +0000",
+          "description": "A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to believe Russia was to blame; Moscow denies this. At least seven Palestinians are killed in new Israeli strikes on Gaza as France's foreign minister Jean-Noel Barrot says he has briefly visited the territory. In Haiti, the medical aid agency MSF warns that hun…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvg7xb.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvgb5v",
+          "guid": "urn:bbc:podcast:p0pvgb5v"
+        },
+        {
+          "title": "Lebanon's PM pleads for unity after Hezbollah rally",
+          "date": "Mon, 21 Dec 2026 05:22:00 +0000",
+          "description": "Nawaf Salam, the prime minister of Lebanon, has called on the country to unite against \"sedition\" after Hezbollah staged a huge demonstration in Beirut against the government, which is trying to disarm the militant group. At least one person was shot dead when clashes broke out between supporters and opponents of Hezbollah. Also: attacks by Russia and Ukraine against each other's bridges have been continuing with a crossing over the River Dnipro in southern Ukraine the latest to be targeted. An…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvbfpr.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvbfqg",
+          "guid": "urn:bbc:podcast:p0pvbfqg"
+        },
+        {
           "title": "The Global Story: Why the US is betting on a controversial cancer test",
           "date": "Sun, 20 Dec 2026 20:00:00 +0000",
           "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people, failed to meet its primary goal. So why has the US given Galleri the green li…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptxqvn.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0ptxtrv",
           "guid": "urn:bbc:podcast:p0ptxtrv"
-        },
-        {
-          "title": "US Congress defies Trump veto on Epstein files",
-          "date": "Thu, 17 Dec 2026 16:55:00 +0000",
-          "description": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move, saying it jeopardises the privacy of abuse survivors and opens officials to legal attack; however his veto can be overridden with the backing of two-thirds of the House - now secured - and of the Senate. The Philippines Senate convicts Vice-President Sara Duterte in her impeachment tr…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pttq85.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pttr5p",
-          "guid": "urn:bbc:podcast:p0pttr5p"
-        },
-        {
-          "title": "UN peacekeepers killed by Israeli artillery in Syria",
-          "date": "Thu, 17 Dec 2026 05:50:00 +0000",
-          "description": "Israel apologises after a military strike hits a UN post in southern Syria, killing four Nepali peacekeepers and injuring at least ten others. Both Nepal and Syria have criticised the attack. Also: In the wake of a landmark court settlement in the US, the social media giant Meta begins rolling out new safety controls for teenagers on Facebook and Instagram. Argentina enters another recession in a blow to President Javier Milei, who took office three years ago promising to curb inflation and jum…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptp79h.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ptp7xg",
-          "guid": "urn:bbc:podcast:p0ptp7xg"
         }
       ]
     },
