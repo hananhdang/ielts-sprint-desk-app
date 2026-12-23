@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T02:40:48Z",
+  "updatedAt": "2026-12-23T01:24:28Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "US Congress passes export controls on AI chips",
+          "date": "Tue, 22 Dec 2026 17:29:00 +0000",
+          "description": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscription crisis, seizing any service-age men they can find. We have a special report o…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvph43.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvphsm",
+          "guid": "urn:bbc:podcast:p0pvphsm"
+        },
+        {
+          "title": "Interim head chosen to lead United Nations",
+          "date": "Tue, 22 Dec 2026 05:40:00 +0000",
+          "description": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the government to strengthen the laws on consent. Joanne Young was speaking after Philip Young was sentenced to…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvjqpd.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvjqzw",
+          "guid": "urn:bbc:podcast:p0pvjqzw"
+        },
+        {
           "title": "European team join investigation of Serbia weapons blast",
           "date": "Mon, 21 Dec 2026 16:51:00 +0000",
           "description": "A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to believe Russia was to blame; Moscow denies this. At least seven Palestinians are killed in new Israeli strikes on Gaza as France's foreign minister Jean-Noel Barrot says he has briefly visited the territory. In Haiti, the medical aid agency MSF warns that hun…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv3k43.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pv3k5v",
           "guid": "urn:bbc:podcast:p0pv3k5v"
-        },
-        {
-          "title": "Japan to overhaul its defence and security",
-          "date": "Fri, 18 Dec 2026 16:32:00 +0000",
-          "description": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening military ties with both China and North Korea. Also: Rescuers in India are struggling to navigate the…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv13ml.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pv15kl",
-          "guid": "urn:bbc:podcast:p0pv15kl"
-        },
-        {
-          "title": "Intelligence failures not to blame for Bondi Beach shootings",
-          "date": "Fri, 18 Dec 2026 06:10:00 +0000",
-          "description": "An Australian royal commission has concluded that extra counter-terrorism resources would not have prevented last year's mass shooting at Bondi Beach, in which fifteen people were killed at a Hanukkah celebration. The inquiry, led by a high court judge, made 74 recommendations. The prime minister, Anthony Albanese, described the report as an important blueprint for tackling antisemitism and making Jewish Australians feel safe. Also: Both houses of the US Congress overturn President Trump's veto…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptxqvn.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ptxtrv",
-          "guid": "urn:bbc:podcast:p0ptxtrv"
         }
       ]
     },
