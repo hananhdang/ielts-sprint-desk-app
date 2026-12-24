@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T01:24:28Z",
+  "updatedAt": "2026-12-24T01:29:02Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Hezbollah attempts to shut down Lebanon's capital",
+          "date": "Wed, 23 Dec 2026 15:03:00 +0000",
+          "description": "Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah. Also: Kenya announces the country is free of Ebola, but conflict is fuelling the spread of the virus in the Democratic Republic Congo. Israel's new Prime Minister Gadi Eisenkot holds talks with President Trump on Iran and Syria. Will the meeting mark a reset in strained relations be…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvtwz5.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvtzzg",
+          "guid": "urn:bbc:podcast:p0pvtzzg"
+        },
+        {
+          "title": "Clint Eastwood dies aged 96",
+          "date": "Wed, 23 Dec 2026 06:07:00 +0000",
+          "description": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby. Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a f…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvr2y5.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvrdtr",
+          "guid": "urn:bbc:podcast:p0pvrdtr"
+        },
+        {
           "title": "US Congress passes export controls on AI chips",
           "date": "Tue, 22 Dec 2026 17:29:00 +0000",
           "description": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscription crisis, seizing any service-age men they can find. We have a special report o…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv76jl.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pv76lx",
           "guid": "urn:bbc:podcast:p0pv76lx"
-        },
-        {
-          "title": "The Happy Pod: The gingerbread man that ran away",
-          "date": "Sat, 19 Dec 2026 12:00:00 +0000",
-          "description": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are taking part in a competition to dig up paving stones; and the footballer Danny Namaso and his supp…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv1b2s.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pv1dyr",
-          "guid": "urn:bbc:podcast:p0pv1dyr"
-        },
-        {
-          "title": "Luigi Mangione sentenced to 35 years",
-          "date": "Sat, 19 Dec 2026 03:52:00 +0000",
-          "description": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our correspondent at court in New York. Also: Germany's parliament considers banning the right wing AfD party. We find out why seven Chilean firefighters became arsonists. Venice offers tax incentives to landlords who prioritise locals. Fender frets over Stratoca…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv3k43.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pv3k5v",
-          "guid": "urn:bbc:podcast:p0pv3k5v"
         }
       ]
     },
