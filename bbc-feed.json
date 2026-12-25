@@ -1,11 +1,19 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T01:29:02Z",
+  "updatedAt": "2026-12-25T01:20:36Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
       "episodes": [
+        {
+          "title": "What makes a good gift?",
+          "date": "Thu, 24 Dec 2026 11:00:00 +0000",
+          "description": "Do you prefer to get a present you've asked for, or a surprise? Find out why a surprise gift might not be the best idea and learn some useful vocabulary. Becca and Phil talk about giving and receiving gifts for Christmas or any other special event. 6 Minute English now has a VIDEO VERSION! It's the same programme that you know and love, but now you can see us! Watch this podcast here (and find a free worksheet): https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261…",
+          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261224_6_minute_english_what_makes_a_good_gift_download_.mp3",
+          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224",
+          "guid": "urn:bbc:podcast:p0pvfs6d"
+        },
         {
           "title": "How to enjoy winter",
           "date": "Thu, 17 Dec 2026 09:01:00 +0000",
@@ -61,14 +69,6 @@
           "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261105_6min_could_vaccines_cure_cancer_download.mp3",
           "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261105",
           "guid": "urn:bbc:podcast:p0pldm3h"
-        },
-        {
-          "title": "Is aircon the answer to a heating world?",
-          "date": "Thu, 29 Oct 2026 09:09:00 +0000",
-          "description": "Do you ever feel it is too hot to sleep? With climate change gradually increasing world temperatures, people across the world are becoming increasingly affected by hot weather. In many locations, air conditioning is used to help cool down homes and workplaces, but not everyone has access to this. And it isn't just about getting a good night's sleep – extremely hot weather can be a serious health risk. Georgie and Neil discuss this and teach you some new vocabulary. 6 Minute English now has a VI…",
-          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261029_6_minute_english_is_aircon_the_answer_to_a_heating_world_download.mp3",
-          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261029",
-          "guid": "urn:bbc:podcast:p0pk7d0p"
         }
       ]
     },
@@ -76,6 +76,22 @@
       "label": "Global News Podcast",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
+        {
+          "title": "Ukraine and Russia accuse each other of ceasefire violations",
+          "date": "Thu, 24 Dec 2026 15:40:00 +0000",
+          "description": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of the Thai monarchy. South Korea's appeals court has sentenced the leader of the Unification Church…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw05dk.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pw06ky",
+          "guid": "urn:bbc:podcast:p0pw06ky"
+        },
+        {
+          "title": "Ukraine-Russia Christmas ceasefire begins",
+          "date": "Thu, 24 Dec 2026 05:43:00 +0000",
+          "description": "A two-day Christmas truce has begun between Russia and Ukraine, following a wave of attacks on Ukrainian cities including Zaporizhzhia and Dnipro. This is the first of three scheduled ceasefires over the holiday period. Also: Catherine Pollard becomes the UN's first female interim leader. We hear more about an indigenous tribe that emerged from the Amazon rainforest in Brazil, seeking food. A BBC interview with the boxer who calls herself the Beyoncé of Somalia. The final and biggest supermoon…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvxjk0.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvxkjz",
+          "guid": "urn:bbc:podcast:p0pvxkjz"
+        },
         {
           "title": "Hezbollah attempts to shut down Lebanon's capital",
           "date": "Wed, 23 Dec 2026 15:03:00 +0000",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvbfpr.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pvbfqg",
           "guid": "urn:bbc:podcast:p0pvbfqg"
-        },
-        {
-          "title": "The Global Story: Why the US is betting on a controversial cancer test",
-          "date": "Sun, 20 Dec 2026 20:00:00 +0000",
-          "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people, failed to meet its primary goal. So why has the US given Galleri the green li…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptyrtw.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0ptys9j",
-          "guid": "urn:bbc:podcast:p0ptys9j"
-        },
-        {
-          "title": "Violent anti-government protests in Israel",
-          "date": "Sun, 20 Dec 2026 04:30:00 +0000",
-          "description": "Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six people died in Bangladesh as supporters of the ousted prime minister, Sheikh Hasina, clashed with secu…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv76jl.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pv76lx",
-          "guid": "urn:bbc:podcast:p0pv76lx"
         }
       ]
     },
