@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T01:20:36Z",
+  "updatedAt": "2026-12-26T01:11:37Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Happy Pod: The best stories of 2026",
+          "date": "Fri, 25 Dec 2026 18:00:00 +0000",
+          "description": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fat…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvlz7b.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvm25h",
+          "guid": "urn:bbc:podcast:p0pvm25h"
+        },
+        {
+          "title": "Netherlands bans Meta smart glasses",
+          "date": "Fri, 25 Dec 2026 05:42:00 +0000",
+          "description": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to have more children, as global birth rates continue to fall. And dreams of a white Christmas...in A…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw23z7.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pw246q",
+          "guid": "urn:bbc:podcast:p0pw246q"
+        },
+        {
           "title": "Ukraine and Russia accuse each other of ceasefire violations",
           "date": "Thu, 24 Dec 2026 15:40:00 +0000",
           "description": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of the Thai monarchy. South Korea's appeals court has sentenced the leader of the Unification Church…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvjqpd.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pvjqzw",
           "guid": "urn:bbc:podcast:p0pvjqzw"
-        },
-        {
-          "title": "European team join investigation of Serbia weapons blast",
-          "date": "Mon, 21 Dec 2026 16:51:00 +0000",
-          "description": "A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to believe Russia was to blame; Moscow denies this. At least seven Palestinians are killed in new Israeli strikes on Gaza as France's foreign minister Jean-Noel Barrot says he has briefly visited the territory. In Haiti, the medical aid agency MSF warns that hun…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvg7xb.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvgb5v",
-          "guid": "urn:bbc:podcast:p0pvgb5v"
-        },
-        {
-          "title": "Lebanon's PM pleads for unity after Hezbollah rally",
-          "date": "Mon, 21 Dec 2026 05:22:00 +0000",
-          "description": "Nawaf Salam, the prime minister of Lebanon, has called on the country to unite against \"sedition\" after Hezbollah staged a huge demonstration in Beirut against the government, which is trying to disarm the militant group. At least one person was shot dead when clashes broke out between supporters and opponents of Hezbollah. Also: attacks by Russia and Ukraine against each other's bridges have been continuing with a crossing over the River Dnipro in southern Ukraine the latest to be targeted. An…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvbfpr.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvbfqg",
-          "guid": "urn:bbc:podcast:p0pvbfqg"
         }
       ]
     },
@@ -146,6 +146,14 @@
       "label": "Learning English Drama",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9s1.rss",
       "episodes": [
+        {
+          "title": "Classic Stories: The North Wind and the Sun",
+          "date": "Fri, 25 Dec 2026 11:00:00 +0000",
+          "description": "Enjoy a classic story in English and learn 10 uses of ‘catch’ - in 5 minutes. Try The Reading Room for exam-style practice: https://www.bbc.co.uk/learningenglish/features/the_reading_room Subscribe to our email newsletter to get the latest tips and programmes: https://www.bbc.co.uk/send/u178220599",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvkqvx.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvkrk2",
+          "guid": "urn:bbc:podcast:p0pvkrk2"
+        },
         {
           "title": "Classic Stories: Moby Dick",
           "date": "Fri, 18 Dec 2026 11:55:00 +0000",
@@ -201,14 +209,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pfvtdk.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pfvvjz",
           "guid": "urn:bbc:podcast:p0pfvvjz"
-        },
-        {
-          "title": "Classic Stories: The Snow Queen",
-          "date": "Fri, 02 Oct 2026 09:05:00 +0000",
-          "description": "Enjoy a classic story in English, read by Tim. Find more programmes where you can learn English through stories here: https://www.bbc.co.uk/learningenglish/english/stories Get weekly tips and updates from your favourite BBC Learning English presenters by signing up to our email newsletter: https://www.bbc.co.uk/send/u178220599 Get in touch! Why not email us at learningenglish@bbc.co.uk",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pdm5cz.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pdm6jq",
-          "guid": "urn:bbc:podcast:p0pdm6jq"
         }
       ]
     }
