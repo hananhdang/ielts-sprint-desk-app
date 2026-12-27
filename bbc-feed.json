@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:11:37Z",
+  "updatedAt": "2026-12-27T00:49:41Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,14 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Explosions in Kyiv as ceasefire ends",
+          "date": "Sat, 26 Dec 2026 04:27:00 +0000",
+          "description": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? The Global…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw4r8c.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pw4rbc",
+          "guid": "urn:bbc:podcast:p0pw4rbc"
+        },
+        {
           "title": "The Happy Pod: The best stories of 2026",
           "date": "Fri, 25 Dec 2026 18:00:00 +0000",
           "description": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fat…",
@@ -131,14 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvph43.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pvphsm",
           "guid": "urn:bbc:podcast:p0pvphsm"
-        },
-        {
-          "title": "Interim head chosen to lead United Nations",
-          "date": "Tue, 22 Dec 2026 05:40:00 +0000",
-          "description": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the government to strengthen the laws on consent. Joanne Young was speaking after Philip Young was sentenced to…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvjqpd.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvjqzw",
-          "guid": "urn:bbc:podcast:p0pvjqzw"
         }
       ]
     },
