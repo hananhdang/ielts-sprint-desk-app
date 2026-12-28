@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T00:49:41Z",
+  "updatedAt": "2026-12-28T01:06:02Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "The Global Story: The politics of time",
+          "date": "Sun, 27 Dec 2026 20:00:00 +0000",
+          "description": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US government, or politicians globally, have experimented with whether to change the clocks or not. So what happens when time becomes a political issue? Asma speaks to Dr David Prerau, who has consulted the US and UK governments on Daylight Saving Time, and is the au…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvysfh.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvysvl",
+          "guid": "urn:bbc:podcast:p0pvysvl"
+        },
+        {
+          "title": "Cuban president vows not to surrender to US aggression",
+          "date": "Sun, 27 Dec 2026 04:56:00 +0000",
+          "description": "President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah's military chief of staff in an airstrike in Lebanon. Ukraine deploys robots to rescue civilians from the front line. El Niño batters South America with extreme weather. Korean food wins over the world but struggles at home. And would you like a pet brick? Th…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw8f4p.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pw8f8y",
+          "guid": "urn:bbc:podcast:p0pw8f8y"
+        },
+        {
           "title": "Explosions in Kyiv as ceasefire ends",
           "date": "Sat, 26 Dec 2026 04:27:00 +0000",
           "description": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? The Global…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvtwz5.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pvtzzg",
           "guid": "urn:bbc:podcast:p0pvtzzg"
-        },
-        {
-          "title": "Clint Eastwood dies aged 96",
-          "date": "Wed, 23 Dec 2026 06:07:00 +0000",
-          "description": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby. Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a f…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvr2y5.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvrdtr",
-          "guid": "urn:bbc:podcast:p0pvrdtr"
-        },
-        {
-          "title": "US Congress passes export controls on AI chips",
-          "date": "Tue, 22 Dec 2026 17:29:00 +0000",
-          "description": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscription crisis, seizing any service-age men they can find. We have a special report o…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvph43.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvphsm",
-          "guid": "urn:bbc:podcast:p0pvphsm"
         }
       ]
     },
