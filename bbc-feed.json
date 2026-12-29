@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T01:06:02Z",
+  "updatedAt": "2026-12-29T03:42:38Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "US attack on Cuba",
+          "date": "Mon, 28 Dec 2026 13:26:00 +0000",
+          "description": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tried to retaliate. Cuban Americans turned out in the early hours in Miami to welcome the US strikes. The Cuban president, Miguel Diaz-Canel, said Cuba had no offensive weapons intended to strike US territory but said its armed forces were ready to repel any aggr…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwf3f3.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwf3sx",
+          "guid": "urn:bbc:podcast:p0pwf3sx"
+        },
+        {
+          "title": "Trump won't sign, or veto, China AI chip bill",
+          "date": "Mon, 28 Dec 2026 05:27:00 +0000",
+          "description": "President Trump says he won't sign the bill limiting AI chip exports because it would do \"serious damage\" to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days. Also: US politicians from across the political spectrum have urged President Trump not to take military action against Cuba. We speak to our correspondent in Beijing about what might happen next. Security is being tightened on the border between Bangladesh and India which…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwc9hc.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwc9wf",
+          "guid": "urn:bbc:podcast:p0pwc9wf"
+        },
+        {
           "title": "The Global Story: The politics of time",
           "date": "Sun, 27 Dec 2026 20:00:00 +0000",
           "description": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US government, or politicians globally, have experimented with whether to change the clocks or not. So what happens when time becomes a political issue? Asma speaks to Dr David Prerau, who has consulted the US and UK governments on Daylight Saving Time, and is the au…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw05dk.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pw06ky",
           "guid": "urn:bbc:podcast:p0pw06ky"
-        },
-        {
-          "title": "Ukraine-Russia Christmas ceasefire begins",
-          "date": "Thu, 24 Dec 2026 05:43:00 +0000",
-          "description": "A two-day Christmas truce has begun between Russia and Ukraine, following a wave of attacks on Ukrainian cities including Zaporizhzhia and Dnipro. This is the first of three scheduled ceasefires over the holiday period. Also: Catherine Pollard becomes the UN's first female interim leader. We hear more about an indigenous tribe that emerged from the Amazon rainforest in Brazil, seeking food. A BBC interview with the boxer who calls herself the Beyoncé of Somalia. The final and biggest supermoon…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvxjk0.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvxkjz",
-          "guid": "urn:bbc:podcast:p0pvxkjz"
-        },
-        {
-          "title": "Hezbollah attempts to shut down Lebanon's capital",
-          "date": "Wed, 23 Dec 2026 15:03:00 +0000",
-          "description": "Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah. Also: Kenya announces the country is free of Ebola, but conflict is fuelling the spread of the virus in the Democratic Republic Congo. Israel's new Prime Minister Gadi Eisenkot holds talks with President Trump on Iran and Syria. Will the meeting mark a reset in strained relations be…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvtwz5.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvtzzg",
-          "guid": "urn:bbc:podcast:p0pvtzzg"
         }
       ]
     },
