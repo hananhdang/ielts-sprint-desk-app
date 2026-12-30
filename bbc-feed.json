@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T03:42:38Z",
+  "updatedAt": "2026-12-30T01:52:46Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "International pressure on US rises after Cuba attack",
+          "date": "Tue, 29 Dec 2026 15:30:00 +0000",
+          "description": "President Trump is facing mounting international criticism for his decision to attack a military base in the Cuban capital Havana. The President said he ordered the strike because Cuba's drone capabilities posed a “direct threat” to the United States. Senior Democrat lawmakers say a congressional intelligence briefing revealed no imminent threat to Washington that would warrant such action. China's Foreign Minister Wang Yi condemned what he called the \"arbitrary use of force''. Britain's Foreig…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwjyk0.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwjz40",
+          "guid": "urn:bbc:podcast:p0pwjz40"
+        },
+        {
+          "title": "What's next after US strikes on Cuba?",
+          "date": "Tue, 29 Dec 2026 05:53:00 +0000",
+          "description": "Cuba's president, Miguel Diaz-Canel, has accused the US of seeking to exterminate the Cuban people and insisted that nothing would force his country to make concessions. Donald Trump has said military action \"may go all the way\", but his strikes have been met with strong criticism at home and abroad, and galvanised Democrats' attempts to curtail his powers. Also: In a rare acknowledgement, President Putin has admitted that Russia was responsible for a cruise missile entering Finnish airspace la…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwgy6m.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwh07v",
+          "guid": "urn:bbc:podcast:p0pwh07v"
+        },
+        {
           "title": "US attack on Cuba",
           "date": "Mon, 28 Dec 2026 13:26:00 +0000",
           "description": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tried to retaliate. Cuban Americans turned out in the early hours in Miami to welcome the US strikes. The Cuban president, Miguel Diaz-Canel, said Cuba had no offensive weapons intended to strike US territory but said its armed forces were ready to repel any aggr…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvlz7b.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pvm25h",
           "guid": "urn:bbc:podcast:p0pvm25h"
-        },
-        {
-          "title": "Netherlands bans Meta smart glasses",
-          "date": "Fri, 25 Dec 2026 05:42:00 +0000",
-          "description": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to have more children, as global birth rates continue to fall. And dreams of a white Christmas...in A…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw23z7.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pw246q",
-          "guid": "urn:bbc:podcast:p0pw246q"
-        },
-        {
-          "title": "Ukraine and Russia accuse each other of ceasefire violations",
-          "date": "Thu, 24 Dec 2026 15:40:00 +0000",
-          "description": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of the Thai monarchy. South Korea's appeals court has sentenced the leader of the Unification Church…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw05dk.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pw06ky",
-          "guid": "urn:bbc:podcast:p0pw06ky"
         }
       ]
     },
