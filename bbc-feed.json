@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-30T01:52:46Z",
+  "updatedAt": "2026-12-31T01:43:22Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Russia bombards Ukraine before New Year ceasefire",
+          "date": "Wed, 30 Dec 2026 15:35:00 +0000",
+          "description": "Russia strikes Ukrainian cities and energy plants with waves of missiles and drones ahead of a two-day New Year ceasefire. Moscow says some of its border areas have come under Ukrainian attack with 10 people killed in the Kursk region. Despite the continuing hostilities, an exchange of 700 prisoners is under way. Avalanches and landslides in the Himalayas, triggered by record snowfall and rain, are now reported to have killed at least 25 people. The value of shares in the parent company of Gucc…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwp438.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwp4hx",
+          "guid": "urn:bbc:podcast:p0pwp4hx"
+        },
+        {
+          "title": "US isolated at emergency UN meeting on Cuba",
+          "date": "Wed, 30 Dec 2026 05:15:00 +0000",
+          "description": "UN Secretary General Antonio Guterres condemned the US attack on Cuba as a \"violation of international law.\" US Ambassador to the UN Mike Waltz defended the strikes calling Cuba a \"growing military threat.\" Cuba's UN representative Ernesto Soberón Guzmán said the US justification was \"slanderous and false.\" Also: The FBI is reportedly investigating a cyber attack at Google, in which a hacker stole software code behind two of its most advanced AI models. An eleven-year-old boy has been enthroned…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwlksh.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwlkyn",
+          "guid": "urn:bbc:podcast:p0pwlkyn"
+        },
+        {
           "title": "International pressure on US rises after Cuba attack",
           "date": "Tue, 29 Dec 2026 15:30:00 +0000",
           "description": "President Trump is facing mounting international criticism for his decision to attack a military base in the Cuban capital Havana. The President said he ordered the strike because Cuba's drone capabilities posed a “direct threat” to the United States. Senior Democrat lawmakers say a congressional intelligence briefing revealed no imminent threat to Washington that would warrant such action. China's Foreign Minister Wang Yi condemned what he called the \"arbitrary use of force''. Britain's Foreig…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw8f4p.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pw8f8y",
           "guid": "urn:bbc:podcast:p0pw8f8y"
-        },
-        {
-          "title": "Explosions in Kyiv as ceasefire ends",
-          "date": "Sat, 26 Dec 2026 04:27:00 +0000",
-          "description": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? The Global…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw4r8c.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pw4rbc",
-          "guid": "urn:bbc:podcast:p0pw4rbc"
-        },
-        {
-          "title": "The Happy Pod: The best stories of 2026",
-          "date": "Fri, 25 Dec 2026 18:00:00 +0000",
-          "description": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fat…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvlz7b.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvm25h",
-          "guid": "urn:bbc:podcast:p0pvm25h"
         }
       ]
     },
