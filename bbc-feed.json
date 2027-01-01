@@ -1,11 +1,19 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T01:43:22Z",
+  "updatedAt": "2027-01-01T01:54:44Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss",
       "episodes": [
+        {
+          "title": "Why can alcohol make you anxious?",
+          "date": "Thu, 31 Dec 2026 11:00:00 +0000",
+          "description": "It's New Year's Eve, which for many people around the world means a party, and perhaps an alcoholic drink. Becca and Phil find out how drinking alcohol affects your brain and why it can make you feel anxious the day after drinking. Learn more about this and some useful new vocabulary. 6 Minute English now has a VIDEO VERSION! It's the same programme that you know and love, but now you can see us! Watch this podcast here (and find a free worksheet): https://www.bbc.co.uk/learningenglish/english/…",
+          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261217_6_minute_english_how_to_enjoy_winter_download.mp3",
+          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+          "guid": "urn:bbc:podcast:p0pvfv2d"
+        },
         {
           "title": "What makes a good gift?",
           "date": "Thu, 24 Dec 2026 11:00:00 +0000",
@@ -61,14 +69,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pmkqml.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pmkr5c",
           "guid": "urn:bbc:podcast:p0pmkr5c"
-        },
-        {
-          "title": "Could vaccines cure cancer?",
-          "date": "Thu, 05 Nov 2026 09:36:00 +0000",
-          "description": "When was the last time you had a vaccination, and what was it for? Many of us get vaccinations when we are children or when we go travelling, but did you know that scientists have been developing vaccines that can be personalised to help your body keep itself clear of some specific cancer types? Georgie and Phil discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO VERSION! 6 Minute English now comes with a video! It's the same programme that you know and love, but no…",
-          "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261105_6min_could_vaccines_cure_cancer_download.mp3",
-          "link": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261105",
-          "guid": "urn:bbc:podcast:p0pldm3h"
         }
       ]
     },
@@ -76,6 +76,22 @@
       "label": "Global News Podcast",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
+        {
+          "title": "Dozens killed in Kashmir avalanche",
+          "date": "Thu, 31 Dec 2026 15:30:00 +0000",
+          "description": "Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez Valley. Also, there's been an upsurge in tension between the United States and Iran, with more ships being hit in the Strait of Hormuz. The second of three 48-hour ceasefires between Russia and Ukraine over the Christmas and New Year holidays seems to be holdi…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwtj0p.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwtl0w",
+          "guid": "urn:bbc:podcast:p0pwtl0w"
+        },
+        {
+          "title": "Second Ukraine Russia ceasefire underway",
+          "date": "Thu, 31 Dec 2026 05:22:00 +0000",
+          "description": "A 48-hour truce between Moscow and Kyiv, due to remain in place until the evening of 1 January, has taken effect. It follows deadly strikes from both countries. Ahead of the pause, around three hundred and fifty prisoners of war were returned on both sides. Also: President Diaz-Canel has stated that Cuba \"will not kneel before the empire\" following Monday's US airstrikes on Havana. President Trump has claimed the US is in constant communication with the Cuban government, without being precise o…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwqwz1.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwqx28",
+          "guid": "urn:bbc:podcast:p0pwqx28"
+        },
         {
           "title": "Russia bombards Ukraine before New Year ceasefire",
           "date": "Wed, 30 Dec 2026 15:35:00 +0000",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwc9hc.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pwc9wf",
           "guid": "urn:bbc:podcast:p0pwc9wf"
-        },
-        {
-          "title": "The Global Story: The politics of time",
-          "date": "Sun, 27 Dec 2026 20:00:00 +0000",
-          "description": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US government, or politicians globally, have experimented with whether to change the clocks or not. So what happens when time becomes a political issue? Asma speaks to Dr David Prerau, who has consulted the US and UK governments on Daylight Saving Time, and is the au…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvysfh.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pvysvl",
-          "guid": "urn:bbc:podcast:p0pvysvl"
-        },
-        {
-          "title": "Cuban president vows not to surrender to US aggression",
-          "date": "Sun, 27 Dec 2026 04:56:00 +0000",
-          "description": "President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah's military chief of staff in an airstrike in Lebanon. Ukraine deploys robots to rescue civilians from the front line. El Niño batters South America with extreme weather. Korean food wins over the world but struggles at home. And would you like a pet brick? Th…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw8f4p.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pw8f8y",
-          "guid": "urn:bbc:podcast:p0pw8f8y"
         }
       ]
     },
