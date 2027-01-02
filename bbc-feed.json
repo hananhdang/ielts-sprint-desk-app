@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T01:54:44Z",
+  "updatedAt": "2027-01-02T01:59:08Z",
   "feeds": {
     "six": {
       "label": "6 Minute English",
@@ -77,6 +77,22 @@
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "episodes": [
         {
+          "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+          "date": "Fri, 01 Jan 2027 15:14:00 +0000",
+          "description": "The Gaza civil defence service, which operates under the Hamas-led government, says at least 15 people have been killed in Israeli attacks today. In one incident, eight family members, including two children and two women, are reported to have been killed by Israeli artillery shelling of a house in Gaza City. The Israeli military said it carried out two strikes against \"terrorists\" but did not give any details. Also, Switzerland marks one year since a deadly bar fire in the resort of Crans-Mont…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwys3q.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwysxp",
+          "guid": "urn:bbc:podcast:p0pwysxp"
+        },
+        {
+          "title": "Putin and Zelensky thank troops as brief ceasefire holds",
+          "date": "Fri, 01 Jan 2027 05:44:00 +0000",
+          "description": "The Russian and Ukrainian leaders have marked the New Year with speeches praising the bravery of their militaries and the stoicism of their civilian populations. We ask what the future could hold for both sides. Also: what European countries can learn from Finland about preparing for the possibility of a war with Russia. Commemorations are held in a Swiss ski resort, a year after a blaze killed more than 40 young people during New Year celebrations. Havana calls for \"respectful\" dialogue with W…",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwwpdl.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pwwpjg",
+          "guid": "urn:bbc:podcast:p0pwwpjg"
+        },
+        {
           "title": "Dozens killed in Kashmir avalanche",
           "date": "Thu, 31 Dec 2026 15:30:00 +0000",
           "description": "Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez Valley. Also, there's been an upsurge in tension between the United States and Iran, with more ships being hit in the Strait of Hormuz. The second of three 48-hour ceasefires between Russia and Ukraine over the Christmas and New Year holidays seems to be holdi…",
@@ -123,22 +139,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwgy6m.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0pwh07v",
           "guid": "urn:bbc:podcast:p0pwh07v"
-        },
-        {
-          "title": "US attack on Cuba",
-          "date": "Mon, 28 Dec 2026 13:26:00 +0000",
-          "description": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tried to retaliate. Cuban Americans turned out in the early hours in Miami to welcome the US strikes. The Cuban president, Miguel Diaz-Canel, said Cuba had no offensive weapons intended to strike US territory but said its armed forces were ready to repel any aggr…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwf3f3.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pwf3sx",
-          "guid": "urn:bbc:podcast:p0pwf3sx"
-        },
-        {
-          "title": "Trump won't sign, or veto, China AI chip bill",
-          "date": "Mon, 28 Dec 2026 05:27:00 +0000",
-          "description": "President Trump says he won't sign the bill limiting AI chip exports because it would do \"serious damage\" to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days. Also: US politicians from across the political spectrum have urged President Trump not to take military action against Cuba. We speak to our correspondent in Beijing about what might happen next. Security is being tightened on the border between Bangladesh and India which…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwc9hc.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pwc9wf",
-          "guid": "urn:bbc:podcast:p0pwc9wf"
         }
       ]
     },
@@ -146,6 +146,14 @@
       "label": "Learning English Drama",
       "sourceUrl": "https://podcasts.files.bbci.co.uk/p02pc9s1.rss",
       "episodes": [
+        {
+          "title": "Classic Stories: The Princess and the Pea",
+          "date": "Fri, 01 Jan 2027 11:00:00 +0000",
+          "description": "Enjoy a classic story in English and learn 9 uses of ‘sleep’ - in 5 minutes. Try The Reading Room to practise your reading skills: https://www.bbc.co.uk/learningenglish/features/the_reading_room Subscribe to our email newsletter for weekly updates about our new podcasts and videos: https://www.bbc.co.uk/send/u178220599",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvkrn7.mp3",
+          "link": "https://www.bbc.co.uk/programmes/p0pvksyr",
+          "guid": "urn:bbc:podcast:p0pvksyr"
+        },
         {
           "title": "Classic Stories: The North Wind and the Sun",
           "date": "Fri, 25 Dec 2026 11:00:00 +0000",
@@ -201,14 +209,6 @@
           "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ph0tzp.mp3",
           "link": "https://www.bbc.co.uk/programmes/p0ph0vkc",
           "guid": "urn:bbc:podcast:p0ph0vkc"
-        },
-        {
-          "title": "Classic Stories: Cinderella",
-          "date": "Fri, 09 Oct 2026 10:12:00 +0000",
-          "description": "Enjoy a classic story in English and learn 12 uses of ‘go’ - in 5 minutes. SKILLS: ✔️ https://www.bbc.co.uk/learningenglish/english/skills SUBSCRIBE TO OUR NEWSLETTER: ✔️ https://www.bbc.co.uk/learningenglish/newsletters FIND BBC LEARNING ENGLISH HERE: Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus LIKE PODCASTS? Try some of our other popular podcasts including: ✔️ 6 Minute English ✔️ Learning English from the News ✔️ Learn…",
-          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pfvtdk.mp3",
-          "link": "https://www.bbc.co.uk/programmes/p0pfvvjz",
-          "guid": "urn:bbc:podcast:p0pfvvjz"
         }
       ]
     }
